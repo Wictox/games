@@ -86,6 +86,11 @@ What the site already does for you:
 - **Only safe links.** Download links must start with `https://`, and cover pictures
   must come from your own `images` folder.
 - **HTTPS is forced** on GitHub Pages.
+- **Repository settings already turned on:** the `main` branch can't be deleted or
+  force-overwritten, secret scanning and push protection are on, immutable releases
+  are on (a published game file can't be swapped out), and the wiki and projects are off.
+- **Commits use your private GitHub address** (`...@users.noreply.github.com`),
+  not your real email.
 
 What **you** should do (only you can):
 1. **Turn on two-factor authentication** on GitHub: Settings → Password and authentication.
@@ -93,12 +98,10 @@ What **you** should do (only you can):
    game files with viruses.
 2. **Keep your email private:** Settings → Emails → tick *Keep my email addresses private*
    and *Block command line pushes that expose my email*.
-3. **Turn on immutable releases:** repository → Settings → General → *Releases* →
-   tick *Enable release immutability*. A published game file then can't be swapped out quietly.
-4. **Publish a checksum with every game**, so players can check their download is genuine.
+3. **Publish a checksum with every game**, so players can check their download is genuine.
    In PowerShell, run `Get-FileHash .\GameOne-Windows.zip` and paste the long code into
    the release notes.
-5. Only you should have write access. Don't add collaborators you don't fully trust.
+4. Only you should have write access. Don't add collaborators you don't fully trust.
 
 Note: Windows may show a "Windows protected your PC" warning for new games. That's
 normal for unsigned indie games and doesn't mean anything is wrong. Removing it would
