@@ -18,7 +18,7 @@ const SITE = {
 
   // Your GoatCounter code: if your dashboard is mygames.goatcounter.com,
   // the code is "mygames". Leave "" until you have signed up.
-  goatcounter: "",
+  goatcounter: "wictox",
 };
 
 // ---------------------------------------------------------------------
