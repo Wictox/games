@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Stats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>STATS</h1>
+      <p class="tagline">Downloads per game, counted by GitHub</p>
+    </header>
+
+    <main>
+      <p id="status" class="note">Loading&hellip;</p>
+      <table id="per-game" hidden>
+        <thead><tr><th>Game</th><th class="num">Downloads</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <h2 id="per-file-title" hidden>Every file</h2>
+      <table id="per-file" hidden>
+        <thead><tr><th>Release</th><th>File</th><th class="num">Downloads</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <h2>Visitors</h2>
+      <p class="note" id="visitors"></p>
+    </main>
+
+    <footer><a href="./">&larr; Back to the games</a></footer>
+  </div>
+
+  <script src="games.js"></script>
+  <script src="stats.js"></script>
+</body>
+</html>
