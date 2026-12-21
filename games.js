@@ -38,9 +38,8 @@ const GAMES = [
   {
     id: "work-in-buvette",
     title: "Work in Buvette",
-    description: "A 3D game for Windows, made with Unity. Download, unzip, and run Work in Buvette.exe to play.",
-    // Add a screenshot as images/work-in-buvette.png and change this to "images/work-in-buvette.png".
-    cover: "",
+    description: "Ahmed only wanted a coffee. But the buvette is short of workers, the orders keep piling up, and the employee behind the counter has an offer he can't refuse: a paid job, starting now.",
+    cover: "images/work-in-buvette.webp",
     tagPrefix: "work-in-buvette-",
     releaseTag: "work-in-buvette-v1.0",
     downloads: [
