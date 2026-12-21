@@ -36,28 +36,18 @@ const SITE = {
 // ---------------------------------------------------------------------
 const GAMES = [
   {
-    id: "game-one",
-    title: "Game One",
-    description: "Write one or two sentences about your game here. What do you do? Why is it fun?",
-    cover: "images/game-one.png",
-    tagPrefix: "game-one-",
-    releaseTag: "game-one-v1.0",
+    id: "work-in-buvette",
+    title: "Work in Buvette",
+    description: "A 3D game for Windows, made with Unity. Download, unzip, and run Work in Buvette.exe to play.",
+    // Add a screenshot as images/work-in-buvette.png and change this to "images/work-in-buvette.png".
+    cover: "",
+    tagPrefix: "work-in-buvette-",
+    releaseTag: "work-in-buvette-v1.0",
     downloads: [
-      { platform: "Windows", file: "GameOne-Windows.zip" },
+      { platform: "Windows", file: "WorkInBuvette-Windows.zip" },
       // Later, for mobile, add a line like one of these:
-      // { platform: "Android", file: "GameOne.apk" },
+      // { platform: "Android", file: "WorkInBuvette.apk" },
       // { platform: "Play in browser", url: "https://example.com/play" },
-    ],
-  },
-  {
-    id: "game-two",
-    title: "Game Two",
-    description: "Another game. Delete this whole block if you only have one game.",
-    cover: "images/game-two.png",
-    tagPrefix: "game-two-",
-    releaseTag: "game-two-v1.0",
-    downloads: [
-      { platform: "Windows", file: "GameTwo-Windows.zip" },
     ],
   },
 ];
