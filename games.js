@@ -5,7 +5,7 @@
 
 const SITE = {
   // Big title at the top of the page
-  title: "MY GAMES",
+  title: "INPT GAMELAB GAMES",
   // Short line under the title
   tagline: "Free indie games. Download, play, have fun!",
   // Your name as shown at the bottom of the page

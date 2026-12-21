@@ -133,3 +133,24 @@ tr.total td { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   .blink { animation: none; }
 }
+
+.arcade-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 24px);
+  margin-bottom: 16px;
+}
+.arcade-title img {
+  width: clamp(60px, 9vw, 96px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  clip-path: circle(44%);
+}
+#site-title { margin: 0; font-size: clamp(16px, 4.4vw, 48px); }
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.grid:has(> .card:only-child) { grid-template-columns: minmax(0, 420px); justify-content: center; }
+@media (max-width: 640px) {
+  #site-title { width: 12em; font-size: 5.3vw; line-height: 1.5; text-shadow: 2px 2px var(--pink); }
+  .arcade-title { gap: 8px; }
+}
